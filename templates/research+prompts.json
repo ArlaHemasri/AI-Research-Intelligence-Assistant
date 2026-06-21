@@ -1,0 +1,14 @@
+{
+  "research_summary": {
+    "description": "Summarizes a research paper",
+    "fields": ["topic", "research_text"]
+  },
+  "key_insights": {
+    "description": "Extracts key insights",
+    "fields": ["content"]
+  },
+  "comparison": {
+    "description": "Compares two research sources",
+    "fields": ["source_a", "source_b"]
+  }
+}
